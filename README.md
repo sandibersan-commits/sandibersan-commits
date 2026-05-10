@@ -51,7 +51,7 @@ Herramientas adquiridas:
 </div>
 
 # QA-portafolio Proyectos
-Urban Routes Testing Project
+'Urban Routes Testing Project'
 
  TripleTen QA Bootcamp | 2026
  
