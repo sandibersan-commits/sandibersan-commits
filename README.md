@@ -96,6 +96,6 @@ API Testing Project
  
  Credit: "Sandra Bernal"
  
- Last Edited on: 03/2026
+ Last Edited on: 07/2026
  
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=7B68EE&height=120&section=footer"/>
