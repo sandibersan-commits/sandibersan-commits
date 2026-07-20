@@ -2,16 +2,14 @@
 
 # Bienvenido👋 a mi perfil de GitHub
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=A020F0&size=25&center=false&lines=Mi+Nombre+es+Sandra+Bernal;Lic.+en+Administración+de+Empresas"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=A020F0&size=25&center=false&lines=Mi+Nombre+es+Sandra+Bernal;QA+Analista+Calidad+de+software"/>
  <p> <i>Antecedentes en auditoría administrativa y análisis de procesos, desarrollando habilidades de detección de inconsistencias, control de calidad y pensamiento analítico aplicables al aseguramiento de calidad de software.</i></p>
-
-<img src="https://media.tenor.com/pPoUmi0Z1fUAAAAC/cat-pet.gif" width="18%" align="right" />
 
 ## ⚡🙋‍♂️ Acerca de mi
 
 </br>
 
-- 🌱QA Engineer en formación con experiencia en testing manual, pruebas de API y documentación de bugs utilizando herramientas como Jira, Postman y DevTools.
+- 🌱QA Engineer certificada en Triple Ten México con experiencia en testing manual, pruebas de API y documentación de bugs utilizando herramientas como Jira, Postman y DevTools.
 Experiencia en diseño y ejecución de casos de prueba funcionales, pruebas exploratorias y validación de interfaces para asegurar la calidad del software.
 Interesada en colaborar con equipos de desarrollo para identificar errores tempranamente, mejorar la estabilidad del producto y optimizar la experiencia del usuario.
 - 📫contactarme por:
